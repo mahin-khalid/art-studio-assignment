@@ -1,0 +1,101 @@
+.container{
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+body{
+   background: linear-gradient(to right, #d63384, #4b1d7a);
+   color: white;
+   height: 300px;
+}
+
+
+.navbar{
+    display: flex;
+    align-items: center;
+    padding: 30px 80px;
+}
+
+.logo{
+    font-size: 28px;
+    font-weight: bold;
+}
+
+ul{
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+}
+
+li{
+    list-style: none;
+    margin-left: 30px;
+    font-size: 14px;
+}
+#btn{
+    margin-left:600px;
+    padding: 8px 16px;
+    background-color: white;
+    color: #4b1d7a;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+
+.para{
+    display: flex;
+   
+    padding: 80px;
+     text-align: right;
+    margin-left: 800px;
+    margin-top:-500px;
+}
+
+.text{
+    width: 40%;
+    
+}
+
+#art{
+    font-size: 50px;
+    letter-spacing: 5px;
+    margin-left: 180px;
+}
+
+ #studio{
+
+     font-size: 50px;
+    letter-spacing: 10px;
+    margin-left: 90px;
+}
+#lorem{
+    margin: 20px 0;
+    font-size: 14px;
+    color: #ddd;
+    line-height: 1.6;
+}
+
+#btn2{
+    padding: 12px 24px;
+    border-radius: 6px;
+    border: none;
+    background-color: #8e24aa;
+    color: white;
+    cursor: pointer;
+}
+
+
+.img1{
+    width: 60%;
+    text-align: center;
+}
+
+#image{
+    width: 500px;
+    max-width: 100%;
+}
+
+pre{
+    font-family: Arial, Helvetica, sans-serif;
+}
